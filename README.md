@@ -11,6 +11,9 @@ Launch rviz2
 ```bash
 ros2 launch nav2_bringup rviz_launch.py
 ```
+```bash
+rviz2 -d /home/mt/Huskey_Nav2MPPI/viewer.rviz
+```
 Clear costmap
 ```bash
 ros2 service call /local_costmap/clear_entirely_local_costmap nav2_msgs/srv/ClearEntireCostmap {}
