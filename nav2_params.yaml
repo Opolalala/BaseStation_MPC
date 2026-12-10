@@ -216,8 +216,8 @@ local_costmap:
           data_type: "PointCloud2"
           marking: True
           clearing: True
-          min_obstacle_height: -1.5
-          max_obstacle_height: 1.0
+          min_obstacle_height: -0.56
+          max_obstacle_height: 0.4
           obstacle_min_range: 0.3
           obstacle_max_range: 3.0
           raytrace_min_range: 0.0
