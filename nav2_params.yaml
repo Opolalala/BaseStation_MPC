@@ -201,7 +201,7 @@ local_costmap:
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 3.0
-        inflation_radius: 0.40
+        inflation_radius: 0.30
       voxel_layer:
         plugin: "nav2_costmap_2d::VoxelLayer"
         enabled: True
@@ -209,7 +209,7 @@ local_costmap:
         origin_z: -1.2
         z_resolution: 0.125
         z_voxels: 16
-        mark_threshold: 0
+        mark_threshold: 1
         observation_sources: zed_cloud
         zed_cloud:
           topic: /zed/zed_node/point_cloud/cloud_registered
