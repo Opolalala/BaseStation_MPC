@@ -24,3 +24,8 @@ Run path publisher
 ```bash
 ros2 run ros2 run husky_mpc path_publisher
 ```
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      footprint: "[[0.0, 0.20], [0.0, -0.20], [-0.60, -0.20], [-0.60, 0.20]]"
+      footprint_padding: 0.02
