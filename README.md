@@ -19,3 +19,4 @@ Clear costmap
 ros2 service call /local_costmap/clear_entirely_local_costmap nav2_msgs/srv/ClearEntireCostmap {}
 ```
 table height is 74cm
+rover height is 
