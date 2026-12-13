@@ -19,7 +19,7 @@ Clear costmap
 ros2 service call /local_costmap/clear_entirely_local_costmap nav2_msgs/srv/ClearEntireCostmap {}
 ```
 table height is 74cm \
-rover height is \
+rover height is 32, width 66, length 86, length without zed(back) 54
 Run path publisher
 ```bash
 ros2 run ros2 run husky_mpc path_publisher
