@@ -31,3 +31,6 @@ local_costmap:
       footprint_padding: 0.02
 when table height 0.74, min_z: -0.56 max_z: 0.4
 when table height 0.32, min_z =-0.98 max_z= -0.02 
+```bash
+ros2 topic echo /cmd_vel --csv > cmd_vel.csv
+```
