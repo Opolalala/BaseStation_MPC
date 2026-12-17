@@ -35,8 +35,17 @@ when table height 0.32, min_z =-0.98 max_z= -0.02
 ros2 topic echo /cmd_vel --csv > cmd_vel.csv
 ```
 ```bash
-ros2 topic pub --rate 10 /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 50.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}"
+timeout 6 ros2 topic pub --rate 20 /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 100.0}}"
 ```
 ```bash
-ros2 topic pub --rate 10 /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 50.0}}"
+timeout 6 ros2 topic pub --rate 20 /cmd_vel geometry_msgs/msg/Twist "{angular: {z: 100.0}}"
+```
+```bash
+ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{}"
+```
+```bash
+ros2 bag record -o run_100 /zed/zed_node/odom /cmd_vel
+```
+```bash
+timeout 6 ros2 topic pub --rate 20 /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 100.0}}" ; ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{}"
 ```
